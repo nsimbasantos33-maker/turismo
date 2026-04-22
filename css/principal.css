@@ -1,0 +1,10 @@
+@import url("../css/icons/bootstrap-icons.min.css");
+
+@font-face {
+  font-family: 'Poppins';
+  src: url('../fonts/Poppins-Light.ttf') format('truetype');
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
